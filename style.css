@@ -1,0 +1,199 @@
+body {
+    background: linear-gradient(
+        180deg,
+        #ffe4f0,
+        #ffd6ec
+    );
+
+    color: #5e3557;
+    font-family: "Trebuchet MS", sans-serif;
+
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #ff4fa3;
+    font-size: 3rem;
+
+    text-shadow:
+        2px 2px 0 white;
+
+    margin-bottom: 25px;
+}
+
+h1::before {
+    content: "🎀 ";
+}
+
+h1::after {
+    content: " 🎀";
+}
+
+#seasonButtons,
+#episodeButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* Hello Kitty buttons */
+
+button {
+    background: linear-gradient(
+        145deg,
+        #ff8cc7,
+        #ffb3da
+    );
+
+    color: white;
+
+    border: none;
+
+    border-radius: 20px;
+
+    padding: 12px 18px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    box-shadow:
+        0 6px 15px rgba(255, 105, 180, 0.4);
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+button:hover {
+
+    transform:
+        translateY(-5px)
+        scale(1.08);
+
+    box-shadow:
+        0 12px 24px rgba(255, 105, 180, 0.5);
+}
+
+button:active {
+
+    transform:
+        scale(.92);
+}
+
+#seasonButtons button {
+
+    width: 150px;
+    height: 65px;
+
+    font-size: 18px;
+}
+
+#episodeInfo {
+
+    background: rgba(255,255,255,0.8);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    margin-top: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(255,105,180,.25);
+
+    animation:
+        popIn .3s ease;
+}
+
+.appearance {
+    color: #37b24d;
+    font-weight: bold;
+}
+
+.death {
+    color: #ff922b;
+    font-weight: bold;
+}
+
+.days {
+    color: #339af0;
+    font-weight: bold;
+}
+
+.events {
+    color: #d6336c;
+}
+
+#timelineContainer {
+
+    margin-top: 40px;
+
+    padding: 20px;
+
+    background: rgba(255,255,255,.8);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 25px rgba(255,105,180,.25);
+}
+
+#timelineCard {
+
+    background: #fff0f8;
+
+    border-radius: 18px;
+
+    padding: 15px;
+
+    box-shadow:
+        0 6px 18px rgba(255,105,180,.2);
+}
+
+#timelineSlider {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    accent-color: hotpink;
+}
+
+#timelineDay {
+
+    text-align: center;
+
+    margin-top: 10px;
+
+    color: #ff4fa3;
+
+    font-weight: bold;
+}
+
+@keyframes popIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(.9)
+            translateY(15px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+    }
+}
